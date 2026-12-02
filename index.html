@@ -105,7 +105,7 @@
                     <a href="#tienda" class="hover:text-roseDeep transition-colors font-bold text-goldDark">Tienda</a>
                 </nav>
 
-                <!-- Right Tools: Search, Login, Cart -->
+                <!-- Right Tools: Search, Login, Odoo Store Link -->
                 <div class="flex items-center gap-3">
                     
                     <!-- Search Bar -->
@@ -132,13 +132,13 @@
                         </div>
                     </div>
 
-                    <!-- Cart Button -->
-                    <button onclick="toggleCart()" class="relative p-2 text-gray-700 hover:text-roseDeep transition-colors focus:outline-none">
+                    <!-- Odoo Store Button -->
+                    <a href="https://chicas-bien2.odoo.com/shop" target="_blank" rel="noopener noreferrer" title="Ir a la tienda oficial en Odoo" class="relative p-2 text-gray-700 hover:text-roseDeep transition-colors focus:outline-none">
                         <i class="fa-solid fa-bag-shopping text-xl text-roseDeep"></i>
-                        <span id="cart-count" class="absolute -top-1 -right-1 bg-goldMetallic text-white text-[10px] font-bold w-5 h-5 rounded-full flex items-center justify-center border-2 border-white">
-                            0
+                        <span class="absolute -top-1 -right-1 bg-goldMetallic text-white text-[9px] font-bold px-1.5 h-4 rounded-full flex items-center justify-center border-2 border-white">
+                            Shop
                         </span>
-                    </button>
+                    </a>
 
                     <!-- Mobile Menu Button -->
                     <button id="mobile-menu-btn" class="lg:hidden p-2 text-gray-700 hover:text-roseDeep">
@@ -517,10 +517,11 @@
                     </div>
                     <div class="flex items-center justify-between border-t border-roseAccent/20 pt-3 mt-auto">
                         <span class="font-bold text-roseDeep text-lg">$350 MXN</span>
-                        <button onclick="addToCart(1, 'Pulsera Amor Propio Chapa de Oro', 350, 'https://images.unsplash.com/photo-1611591475155-4284fa289329?q=80&w=200')" 
-                                class="px-4 py-2 bg-goldMetallic hover:bg-goldDark text-white text-xs font-bold rounded-full shadow-sm hover:shadow-md transition-all">
-                            + Agregar
-                        </button>
+                        <a href="https://chicas-bien2.odoo.com/shop/pulsera-amor-propio-chapa-de-oro-31" target="_blank" rel="noopener noreferrer"
+                           class="px-4 py-2 bg-goldMetallic hover:bg-goldDark text-white text-xs font-bold rounded-full shadow-sm hover:shadow-md transition-all inline-flex items-center gap-1.5">
+                            <span>Comprar</span>
+                            <i class="fa-solid fa-arrow-up-right-from-square text-[10px]"></i>
+                        </a>
                     </div>
                 </div>
 
@@ -542,10 +543,11 @@
                     </div>
                     <div class="flex items-center justify-between border-t border-roseAccent/20 pt-3 mt-auto">
                         <span class="font-bold text-roseDeep text-lg">$290 MXN</span>
-                        <button onclick="addToCart(2, 'Anillo Rose Quartz Gold', 290, 'https://images.unsplash.com/photo-1605100804763-247f67b3557e?q=80&w=200')" 
-                                class="px-4 py-2 bg-goldMetallic hover:bg-goldDark text-white text-xs font-bold rounded-full shadow-sm hover:shadow-md transition-all">
-                            + Agregar
-                        </button>
+                        <a href="https://chicas-bien2.odoo.com/shop/anillo-ajustable-rose-quartz-32" target="_blank" rel="noopener noreferrer"
+                           class="px-4 py-2 bg-goldMetallic hover:bg-goldDark text-white text-xs font-bold rounded-full shadow-sm hover:shadow-md transition-all inline-flex items-center gap-1.5">
+                            <span>Comprar</span>
+                            <i class="fa-solid fa-arrow-up-right-from-square text-[10px]"></i>
+                        </a>
                     </div>
                 </div>
 
@@ -567,10 +569,11 @@
                     </div>
                     <div class="flex items-center justify-between border-t border-roseAccent/20 pt-3 mt-auto">
                         <span class="font-bold text-roseDeep text-lg">$195 MXN</span>
-                        <button onclick="addToCart(3, 'Moño Coquette Pink Satén', 195, 'https://images.unsplash.com/photo-1584297091622-af8e5cb1f180?q=80&w=200')" 
-                                class="px-4 py-2 bg-goldMetallic hover:bg-goldDark text-white text-xs font-bold rounded-full shadow-sm hover:shadow-md transition-all">
-                            + Agregar
-                        </button>
+                        <a href="https://chicas-bien2.odoo.com/shop/mo%C3%B1os-30" target="_blank" rel="noopener noreferrer"
+                           class="px-4 py-2 bg-goldMetallic hover:bg-goldDark text-white text-xs font-bold rounded-full shadow-sm hover:shadow-md transition-all inline-flex items-center gap-1.5">
+                            <span>Comprar</span>
+                            <i class="fa-solid fa-arrow-up-right-from-square text-[10px]"></i>
+                        </a>
                     </div>
                 </div>
 
@@ -592,9 +595,9 @@
                     </div>
                     <div class="flex items-center justify-between border-t border-roseAccent/20 pt-3 mt-auto">
                         <span class="font-bold text-roseDeep text-lg">$420 MXN</span>
-                        <button onclick="addToCart(4, 'Collar Corazón Chicas Bien Gold', 420, 'https://images.unsplash.com/photo-1599643478518-a784e5dc4c8f?q=80&w=200')" 
-                                class="px-4 py-2 bg-goldMetallic hover:bg-goldDark text-white text-xs font-bold rounded-full shadow-sm hover:shadow-md transition-all">
-                            + Agregar
+                        <button type="button" disabled 
+                                class="px-4 py-2 bg-roseSoft text-roseDeep/70 border border-roseAccent/40 text-xs font-bold rounded-full cursor-not-allowed">
+                            Próximamente
                         </button>
                     </div>
                 </div>
@@ -770,40 +773,6 @@
         </div>
     </footer>
 
-    <!-- CARRITO DE COMPRAS -->
-    <div id="cart-drawer" class="fixed inset-0 z-50 hidden transition-opacity">
-        <div onclick="toggleCart()" class="absolute inset-0 bg-black/50 backdrop-blur-sm cursor-pointer"></div>
-        <div class="fixed inset-y-0 right-0 max-w-full flex pl-10">
-            <div class="w-screen max-w-md bg-white shadow-2xl flex flex-col justify-between border-l border-goldMetallic/30">
-                <div class="p-6 bg-roseSoft border-b border-roseAccent/20 flex items-center justify-between">
-                    <div class="flex items-center gap-2">
-                        <i class="fa-solid fa-bag-shopping text-roseDeep text-xl"></i>
-                        <h3 class="font-serif-title text-xl font-bold text-gray-800">Tu Carrito Rosé</h3>
-                    </div>
-                    <button onclick="toggleCart()" class="text-gray-400 hover:text-roseDeep text-xl">
-                        <i class="fa-solid fa-xmark"></i>
-                    </button>
-                </div>
-                <div id="cart-items" class="p-6 overflow-y-auto flex-1 space-y-4">
-                    <div class="text-center py-12 text-gray-400">
-                        <i class="fa-solid fa-heart-crack text-4xl mb-3 text-roseAccent/40"></i>
-                        <p class="text-xs">Tu carrito está vacío por ahora.</p>
-                    </div>
-                </div>
-                <div class="p-6 bg-creamBg border-t border-roseAccent/20 space-y-4">
-                    <div class="flex justify-between items-center text-sm font-semibold">
-                        <span class="text-gray-600">Subtotal</span>
-                        <span id="cart-subtotal" class="text-roseDeep font-bold text-base">$0.00 MXN</span>
-                    </div>
-                    <p class="text-[10px] text-gray-400">Los impuestos y envío se calculan en el checkout.</p>
-                    <button onclick="checkout()" class="w-full py-3.5 bg-gradient-to-r from-roseDeep to-goldMetallic text-white text-xs font-bold uppercase tracking-widest rounded-full shadow-md hover:shadow-lg transition-all">
-                        Proceder al Pago ✨
-                    </button>
-                </div>
-            </div>
-        </div>
-    </div>
-
     <!-- MODAL DE INGRESO / LOGIN -->
     <div id="login-modal" class="fixed inset-0 z-50 hidden items-center justify-center bg-black/60 backdrop-blur-sm p-4">
         <div class="bg-white max-w-sm w-full rounded-3xl p-8 border-2 border-goldMetallic/40 shadow-2xl relative overflow-hidden">
@@ -976,14 +945,13 @@
 
     <!-- JAVASCRIPT APP LOGIC -->
     <script>
-        let cart = [];
         let totalExperiencesCount = 3;
 
         const contentDatabase = [
-            { id: 'p1', title: "Pulsera 'Amor Propio' Chapa de Oro", type: "Tienda", link: "#tienda", icon: "fa-gem" },
-            { id: 'p2', title: "Anillo Ajustable 'Rose Quartz'", type: "Tienda", link: "#tienda", icon: "fa-ring" },
-            { id: 'p3', title: "Moño Aesthetic 'Coquette Pink'", type: "Tienda", link: "#tienda", icon: "fa-ribbon" },
-            { id: 'p4', title: "Collar Corazón 'Chicas Bien'", type: "Tienda", link: "#tienda", icon: "fa-gem" },
+            { id: 'p1', title: "Pulsera 'Amor Propio' Chapa de Oro", type: "Odoo Shop", link: "https://chicas-bien2.odoo.com/shop/pulsera-amor-propio-chapa-de-oro-31", external: true, icon: "fa-gem" },
+            { id: 'p2', title: "Anillo Ajustable 'Rose Quartz'", type: "Odoo Shop", link: "https://chicas-bien2.odoo.com/shop/anillo-ajustable-rose-quartz-32", external: true, icon: "fa-ring" },
+            { id: 'p3', title: "Moño Aesthetic 'Coquette Pink'", type: "Odoo Shop", link: "https://chicas-bien2.odoo.com/shop/mo%C3%B1os-30", external: true, icon: "fa-ribbon" },
+            { id: 'p4', title: "Collar Corazón 'Chicas Bien' (Próximamente)", type: "Tienda", link: "#tienda", external: false, icon: "fa-gem" },
             { id: 1, title: "El poder de un moño rosa y anillos dorados", type: "Artículo", icon: "fa-newspaper" },
             { id: 2, title: "5 rituales para recordar lo valiosa que eres", type: "Artículo", icon: "fa-newspaper" },
             { id: 3, title: "Pulseras compartidas: amistad indestructible", type: "Artículo", icon: "fa-newspaper" }
@@ -1060,18 +1028,26 @@
             const results = contentDatabase.filter(item => item.title.toLowerCase().includes(query));
             
             if (results.length > 0) {
-                resultsContainer.innerHTML = results.map(r => `
-                    <div class="p-3 border-b border-gray-100 hover:bg-roseSoft/50 cursor-pointer flex items-center gap-3 transition-colors" 
-                         onclick="${r.type === 'Artículo' ? `openArticle(${r.id})` : `document.getElementById('search-results').classList.add('hidden'); window.location.href='${r.link}'`}">
-                        <div class="w-8 h-8 rounded-full bg-creamBg text-${r.type === 'Tienda' ? 'goldDark' : 'roseDeep'} flex items-center justify-center border border-gray-200">
-                            <i class="fa-solid ${r.icon} text-[10px]"></i>
+                resultsContainer.innerHTML = results.map(r => {
+                    const isStore = r.type === 'Odoo Shop' || r.type === 'Tienda';
+                    const actionAttr = r.type === 'Artículo'
+                        ? `onclick="openArticle(${r.id})"`
+                        : r.external
+                            ? `onclick="document.getElementById('search-results').classList.add('hidden'); window.open('${r.link}', '_blank', 'noopener,noreferrer')"`
+                            : `onclick="document.getElementById('search-results').classList.add('hidden'); window.location.href='${r.link}'"`;
+
+                    return `
+                        <div class="p-3 border-b border-gray-100 hover:bg-roseSoft/50 cursor-pointer flex items-center gap-3 transition-colors" ${actionAttr}>
+                            <div class="w-8 h-8 rounded-full bg-creamBg text-${isStore ? 'goldDark' : 'roseDeep'} flex items-center justify-center border border-gray-200">
+                                <i class="fa-solid ${r.icon} text-[10px]"></i>
+                            </div>
+                            <div>
+                                <span class="font-semibold text-xs text-gray-800 block">${r.title}</span>
+                                <span class="text-[9px] uppercase font-bold tracking-widest text-${isStore ? 'goldDark' : 'roseAccent'}">${r.type}</span>
+                            </div>
                         </div>
-                        <div>
-                            <span class="font-semibold text-xs text-gray-800 block">${r.title}</span>
-                            <span class="text-[9px] uppercase font-bold tracking-widest text-${r.type === 'Tienda' ? 'goldDark' : 'roseAccent'}">${r.type}</span>
-                        </div>
-                    </div>
-                `).join('');
+                    `;
+                }).join('');
             } else {
                 resultsContainer.innerHTML = `
                     <div class="p-4 text-center">
@@ -1116,81 +1092,6 @@
         mobileMenuBtn.addEventListener('click', () => {
             mobileMenu.classList.toggle('hidden');
         });
-
-        function toggleCart() {
-            const drawer = document.getElementById('cart-drawer');
-            drawer.classList.toggle('hidden');
-        }
-
-        function addToCart(id, name, price, image) {
-            const existingItem = cart.find(item => item.id === id);
-            if (existingItem) {
-                existingItem.quantity += 1;
-            } else {
-                cart.push({ id, name, price, image, quantity: 1 });
-            }
-            updateCartUI();
-            showToast("¡Agregado al Carrito! 💕", `${name} se añadió a tu pedido.`);
-        }
-
-        function changeQuantity(id, delta) {
-            const item = cart.find(item => item.id === id);
-            if (item) {
-                item.quantity += delta;
-                if (item.quantity <= 0) {
-                    cart = cart.filter(i => i.id !== id);
-                }
-            }
-            updateCartUI();
-        }
-
-        function updateCartUI() {
-            const cartItemsContainer = document.getElementById('cart-items');
-            const cartCount = document.getElementById('cart-count');
-            const cartSubtotal = document.getElementById('cart-subtotal');
-
-            const totalCount = cart.reduce((sum, item) => sum + item.quantity, 0);
-            cartCount.innerText = totalCount;
-
-            const subtotal = cart.reduce((sum, item) => sum + (item.price * item.quantity), 0);
-            cartSubtotal.innerText = `$${subtotal.toFixed(2)} MXN`;
-
-            if (cart.length === 0) {
-                cartItemsContainer.innerHTML = `
-                    <div class="text-center py-12 text-gray-400">
-                        <i class="fa-solid fa-heart-crack text-4xl mb-3 text-roseAccent/40"></i>
-                        <p class="text-xs">Tu carrito está vacío por ahora.</p>
-                    </div>
-                `;
-                return;
-            }
-
-            cartItemsContainer.innerHTML = cart.map(item => `
-                <div class="flex items-center gap-4 bg-roseSoft/40 p-3 rounded-xl border border-roseAccent/20">
-                    <img src="${item.image}" alt="${item.name}" class="w-14 h-14 object-cover rounded-lg border border-goldMetallic/30">
-                    <div class="flex-1">
-                        <h4 class="font-serif-title font-bold text-xs text-gray-800 line-clamp-1">${item.name}</h4>
-                        <span class="text-roseDeep font-bold text-xs">$${item.price} MXN</span>
-                        <div class="flex items-center gap-2 mt-1">
-                            <button onclick="changeQuantity(${item.id}, -1)" class="w-5 h-5 bg-white border border-gray-300 rounded-full text-xs font-bold flex items-center justify-center hover:bg-roseAccent hover:text-white">-</button>
-                            <span class="text-xs font-semibold px-1">${item.quantity}</span>
-                            <button onclick="changeQuantity(${item.id}, 1)" class="w-5 h-5 bg-white border border-gray-300 rounded-full text-xs font-bold flex items-center justify-center hover:bg-roseAccent hover:text-white">+</button>
-                        </div>
-                    </div>
-                </div>
-            `).join('');
-        }
-
-        function checkout() {
-            if (cart.length === 0) {
-                showToast("Carrito Vacío", "Por favor agrega accesorios antes de pagar.");
-                return;
-            }
-            showToast("¡Pedido Recibido! 🛍️", "Gracias por comprar tus accesorios en Chicas Bien.");
-            cart = [];
-            updateCartUI();
-            toggleCart();
-        }
 
         function filterProducts(category) {
             const cards = document.querySelectorAll('.product-card');
